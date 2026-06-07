@@ -1,0 +1,14 @@
+C:\Users\User\OneDrive\Desktop\C#Lecture5\C#Lecture5\bin\Debug\net10.0\C#Lecture5.exe
+C:\Users\User\OneDrive\Desktop\C#Lecture5\C#Lecture5\bin\Debug\net10.0\C#Lecture5.deps.json
+C:\Users\User\OneDrive\Desktop\C#Lecture5\C#Lecture5\bin\Debug\net10.0\C#Lecture5.runtimeconfig.json
+C:\Users\User\OneDrive\Desktop\C#Lecture5\C#Lecture5\bin\Debug\net10.0\C#Lecture5.dll
+C:\Users\User\OneDrive\Desktop\C#Lecture5\C#Lecture5\bin\Debug\net10.0\C#Lecture5.pdb
+C:\Users\User\OneDrive\Desktop\C#Lecture5\C#Lecture5\obj\Debug\net10.0\C#Lecture5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Desktop\C#Lecture5\C#Lecture5\obj\Debug\net10.0\C#Lecture5.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Desktop\C#Lecture5\C#Lecture5\obj\Debug\net10.0\C#Lecture5.AssemblyInfo.cs
+C:\Users\User\OneDrive\Desktop\C#Lecture5\C#Lecture5\obj\Debug\net10.0\C#Lecture5.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Desktop\C#Lecture5\C#Lecture5\obj\Debug\net10.0\C#Lecture5.dll
+C:\Users\User\OneDrive\Desktop\C#Lecture5\C#Lecture5\obj\Debug\net10.0\refint\C#Lecture5.dll
+C:\Users\User\OneDrive\Desktop\C#Lecture5\C#Lecture5\obj\Debug\net10.0\C#Lecture5.pdb
+C:\Users\User\OneDrive\Desktop\C#Lecture5\C#Lecture5\obj\Debug\net10.0\C#Lecture5.genruntimeconfig.cache
+C:\Users\User\OneDrive\Desktop\C#Lecture5\C#Lecture5\obj\Debug\net10.0\ref\C#Lecture5.dll
